@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MINT — Digital Excellence</title>
+    <meta name="description" content="MINT — UI/UX, Web Design & Development, Shopify, SEO" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="loading-screen" id="loading-screen">
+        <div class="loading-text">MINT</div>
+    </div>
+    <div class="progress-bar" id="progress-bar"></div>
+    <div class="particles" id="particles"></div>
+
+    <div id="bg-layer">
+        <img class="mural mural-3" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'><defs><linearGradient id='f' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%2300d1a7' /><stop offset='100%' stop-color='%23006f56' /></linearGradient></defs><g fill='none' stroke='url(%23f)' stroke-width='1.5' opacity='0.35'><path d='M400 700 C 200 700, 200 500, 400 300 C 600 500, 600 700, 400 700 Z' /><path d='M400 300 C 350 200, 450 200, 400 300' /><path d='M350 380 L300 350 M450 380 L500 350' /><path d='M320 480 Q 400 520, 480 480' /><circle cx='400' cy='450' r='10' /><path d='M250 600 C 350 750, 450 750, 550 600' stroke-width='1' /></g></svg>" alt="geometric face mural">
+        <img class="mural mural-1" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'><defs><linearGradient id='m' x1='0' x2='1'><stop offset='0' stop-color='%2300d1a7'/><stop offset='1' stop-color='%23009978'/></linearGradient></defs><g fill='none' stroke='url(%23m)' stroke-width='1.5' opacity='0.35'><circle cx='400' cy='400' r='300'/><circle cx='400' cy='400' r='220'/><path d='M400,100 L400,700 M100,400 L700,400 M188,188 L612,612 M188,612 L612,188' stroke-width='0.5'/><path d='M400 180 A 220 220 0 0 1 620 400' /><path d='M180 400 A 220 220 0 0 1 400 620' /><circle cx='259' cy='259' r='10'/><circle cx='541' cy='541' r='10'/><path d='M259,259 L541,541'/></g></svg>" alt="mural">
+        <img class="mural mural-2" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'><defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='%2300d1a7'/><stop offset='1' stop-color='%23006f56'/></linearGradient></defs><g fill='none' stroke='url(%23g)' stroke-width='1.2' opacity='0.3'><path d='M50 300 C 150 100, 350 100, 500 350' /><path d='M80 150 C 200 250, 300 50, 550 100' /><circle cx='50' cy='300' r='6' fill='url(%23g)'/><circle cx='500' cy='350' r='4' fill='url(%23g)'/><circle cx='80' cy='150' r='3' fill='url(%23g)'/><circle cx='550' cy='100' r='5' fill='url(%23g)'/></g></svg>" alt="mural">
+        <div class="hidden-art art-1"></div>
+        <div class="hidden-art art-2"></div>
+    </div>
+    
+    <div class="veil" id="main-veil" aria-hidden="true"></div>
+
+    <div id="app">
+        <div id="cursor" class="cursor" aria-hidden="true"></div>
+
+        <header class="topbar">
+            <div class="logo">
+                <div class="mark">
+                    <img src="LOGOP.jpg" alt="MINT Logo">
+                </div>
+                <div class="brand"><strong>MINT</strong></div>
+            </div>
+            <nav class="nav">
+                <a class="btn" href="#hero">Home</a>
+                <a class="btn" href="#team-leads">Team</a>
+                <a class="btn" href="#skills">Skills</a>
+                <a class="btn" href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="hero" class="hero-new">
+                <div class="hero-content">
+                    <h1 class="main-headline">MI-NT</h1>
+                </div>
+                <div class="image-layers">
+                    <img src="image-color.png" alt="Color Art" class="bg-art-1">
+                    <img src="imgfl.png" alt="Line Art" class="bg-art-2">
+                </div>
+            </section>
+            
+            <section id="team-leads" class="section" data-animate="slide-up">
+                <h2>Meet the Leads</h2>
+                <div class="leads-container">
+                    <div class="lead-card">
+                        <img src="gautham.png" alt="Gautham Anil" class="profile-pic">
+                        <div class="lead-info">
+                            <h3>Gautham Anil</h3>
+                            <p>Founder & Head of Technology</p>
+                            <span>@mintlabs</span>
+                        </div>
+                    </div>
+                    <div class="lead-card">
+                        <img src="karthik.png" alt="Karthik" class="profile-pic">
+                        <div class="lead-info">
+                            <h3>Karthik</h3>
+                            <p>Head of Sales</p>
+                            <span>@minted</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="skills" class="section" data-animate="slide-up">
+                <h2>Our Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-card"><h3>UI/UX Design</h3><p>Intuitive and beautiful user experiences.</p></div>
+                    <div class="skill-card"><h3>Web Development</h3><p>Modern, fast, and responsive websites.</p></div>
+                    <div class="skill-card"><h3>SEO Optimization</h3><p>Climbing the ranks of search engines.</p></div>
+                    <div class="skill-card"><h3>Shopify Stores</h3><p>E-commerce solutions that convert and scale.</p></div>
+                </div>
+            </section>
+            
+            <section id="works" class="section" data-animate="stagger">
+                <h2>Ongoing Works</h2>
+                <div class="projects-grid">
+                    <article class="project flip">
+                        <div class="card-inner">
+                            <div class="face front"><h3>Friends Sanitary</h3><p>Full e-commerce website for a local sanitary ware business.</p></div>
+                            <div class="face back"><p>Shopify, Custom Theme, SEO, Performance Tuning</p></div>
+                        </div>
+                    </article>
+                    <article class="project flip">
+                        <div class="card-inner">
+                            <div class="face front"><h3>Avil Mates</h3><p>Static, brand-focused website for a popular dessert shop.</p></div>
+                            <div class="face back"><p>Figma UI/UX, Responsive HTML/CSS, SEO Structure</p></div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            
+            <section id="contact" class="section contact-section" data-animate="zoom-in">
+                <h2>Let's Build Something Great</h2>
+                <a href="https://wa.me/918590191882" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                    <span class="btn-text">Contact Us on WhatsApp</span>
+                    <span class="liquid"></span>
+                </a>
+            </section>
+        </main>
+
+        <footer class="foot">
+            <div>© <span id="year"></span> Gautham Anil • MINT</div>
+            <div class="socials">
+                <a href="#">LinkedIn</a>
+                <a href="#">Dribbble</a>
+                <a href="#">GitHub</a>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
